@@ -26,7 +26,7 @@ Questions:
     ("code", """# In Google Colab: get the repository first (does nothing when run locally)
 import sys, os
 if "google.colab" in sys.modules and not os.path.exists("brain-viewer-interaction-logger"):
-    !git clone -q https://github.com/iRosses-omics/brain-viewer-interaction-logger.git
+    !git clone -q https://github.com/iMaryam-omics/brain-viewer-interaction-logger.git
     %cd brain-viewer-interaction-logger"""),
     ("code", """from pathlib import Path
 import pandas as pd

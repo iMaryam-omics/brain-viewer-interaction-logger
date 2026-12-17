@@ -1,6 +1,6 @@
 # Brain Morphometry Viewer: Interaction Logging Prototype
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iRosses-omics/brain-viewer-interaction-logger/blob/main/analysis/analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iMaryam-omics/brain-viewer-interaction-logger/blob/main/analysis/analysis.ipynb)
 
 A small exploratory prototype for **data-driven human–computer interaction (HCI) in clinical
 decision support**. It shows how reader behaviour can be logged in a PyQt5 desktop GUI for
